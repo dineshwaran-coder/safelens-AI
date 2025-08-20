@@ -1,0 +1,27 @@
+# SafeLens - Violence Detection System Requirements
+
+# Core ML and Computer Vision
+ultralytics==8.0.196
+opencv-python==4.8.1.78
+numpy==1.24.3
+Pillow==10.0.1
+
+# GUI Framework
+tkinter  # Usually comes with Python
+
+# Audio/Sound
+# winsound is built-in for Windows
+twilio
+
+# Logging and utilities
+logging  # Built-in
+datetime  # Built-in
+threading  # Built-in
+os  # Built-in
+
+# Optional: For advanced features
+# torch>=1.13.0  # PyTorch (if needed for custom models)
+# torchvision>=0.14.0
+# matplotlib>=3.6.0  # For plotting and analysis
+# pandas>=1.5.0  # For data analysis
+# requests>=2.28.0  # For API integrations
